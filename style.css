@@ -1,0 +1,204 @@
+body {
+
+    margin: 0;
+
+    background-color: #000000;
+
+    color: #f5f5f5;
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.6;
+
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+nav a {
+
+    text-decoration: none;
+
+    color: #0be7ff;
+
+    font-weight: bold;
+
+}
+nav a:hover {
+
+    color: #ffffff;
+
+}
+#home {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 50px;
+
+    padding: 100px 20px;
+
+}
+#home img {
+
+    width: 250px;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 3px solid #00ffff;
+
+}
+.hero-content {
+
+    max-width: 500px;
+
+}
+
+h1 {
+
+    font-size: 60px;
+
+    margin-bottom: 10px;
+
+    color: #00e5ffc0;
+
+}
+.subtitle {
+
+    color: #640000b2;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+}
+button {
+
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    background: transparent;
+
+    border: 2px solid #00e5ff;
+
+    color: #00E5FF;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+}
+button:hover {
+
+    background-color: #00e5ff;
+
+    color: black;
+
+}
+section {
+
+    padding: 80px 20px;
+
+}
+
+h2 {
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+    color: #00E5FF;
+
+}
+#about {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    text-align: center;
+
+}
+.skills-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+}
+.skill-card {
+
+    border: 1px solid #4a007f;
+
+    padding: 12px 20px;
+
+    border-radius: 10px;
+
+}
+.projects-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+.project-card {
+
+    width: 280px;
+
+    padding: 20px;
+
+    background-color: #c50303;
+
+    border: 1px solid #000000;
+
+    border-radius: 12px;
+
+}
+.project-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+#contact {
+
+    text-align: center;
+    
+
+}
+@media (max-width: 768px) {
+
+    #home {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+    h1 {
+
+        font-size: 45px;
+
+    }
+
+}
